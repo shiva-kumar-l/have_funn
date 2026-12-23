@@ -26,7 +26,7 @@ export default function App() {
       </header>
       <main>{body}</main>
       {game.toast && <div className="toast"><Sparkles size={16} />{game.toast}</div>}
-      <footer>Made for friends,, teams & harmless mischief <span>✦</span></footer>
+      <footer>Made for friends, teams & harmless mischief <span>✦</span></footer>
     </div>
   );
 }

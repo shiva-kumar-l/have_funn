@@ -187,7 +187,7 @@ export default function TeamTab({ state, game }: { state: GameState; game: Game 
                   >
                     {m.has_picked ? <><Check size={12} /> Picked</> : <><Clock size={12} /> Waiting</>}
                   </span>
-                  <button className="icon-btn" title="History: tasks sent and received" onClick={() => toggleHistory(m.id)}><History size={15} /></button>
+                  {/* <button className="icon-btn" title="History: tasks sent and received" onClick={() => toggleHistory(m.id)}><History size={15} /></button> */}
                   {m.password && <button className="icon-btn" title="Copy login message" onClick={() => copy({ display_name: m.display_name, username: m.username ?? '', password: m.password!, room_name: state.game.name })}><Copy size={15} /></button>}
                   <button className="icon-btn" title="Generate a new password" onClick={() => window.confirm(`Generate a new password for ${m.display_name}? Their old one stops working.`) && reset(m.id)}><KeyRound size={15} /></button>
                   <button
